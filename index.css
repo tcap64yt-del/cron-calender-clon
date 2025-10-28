@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+   
+}
+.btn{
+    background-color: transparent;
+    border: 1px solid red;
+}
+.btn.custom-button{
+    width: 17rem;
+     height:3rem;
+     border: 1px solid orangered;
+      color: white;    
+      box-shadow: 2px 2px 8px 2px rgba(0, 0, 0, 0.5);
+}
+.btn.custom-button:hover{
+    background-color:none;
+    
+}
+.container-fluid.sec-page{
+     background-color: rgb(26, 25, 25);
+}
+.container-fluid.sec-page.bg-black{
+    width: 100%; 
+    height:15rem;
+}
+
+.third-page {
+  min-height: 56vh; /* full viewport height for hero effect */
+}
+.third-page-div{
+    height:49rem;
+     background-color: rgb(26, 25, 25);
+}
+.third-page-sec-text{
+   background-color: rgb(26, 25, 25);
+}
+
+.third-page-about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+ background-color: rgb(26, 25, 25);
+}
+.third-page img{
+    width: 70rem;
+    margin-left: 2rem;
+}
+
+.about {
+  color: #fff;
+  font-size: 8.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  text-align: center;
+  margin: 0;
+}
+
+
+
+.sec-text{
+ color:white;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.1;
+  text-align: center;
+  margin: 0;
+}
+
+.footer{
+    height: 10rem;
+    background-color: black;
+}
+.footer-about a , li{
+    text-decoration: none;
+    color: white;
+    font-size: 0.7rem;
+    list-style: none;
+    margin-left: 0.4rem;
+}
+.privacy-policy{
+    color: rgb(119, 118, 118);
+}
+.Terms-of-Service{
+    color: rgb(119, 118, 118);
+}
+.web-app{
+    color: rgb(119, 118, 118);
+}
+.Download{
+     color: rgb(119, 118, 118);
+}
